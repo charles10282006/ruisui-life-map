@@ -1,8 +1,8 @@
 {
   "version": 0.6,
-  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "generator": "Overpass API 0.7.62.4 2390de5a",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-06T02:57:28Z",
+    "timestamp_osm_base": "2026-12-08T07:24:22Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -2291,23 +2291,6 @@
     "healthcare": "clinic",
     "name": "太平衛生所",
     "opening_hours": "sunrise-sunset"
-  }
-},
-{
-  "type": "way",
-  "id": 1279557306,
-  "center": {
-    "lat": 23.8024878,
-    "lon": 121.4621939
-  },
-  "tags": {
-    "building": "yes",
-    "building:levels": "1",
-    "name": "林榮新光車站",
-    "name:en": "Linrong Shin Kong Station",
-    "public_transport": "station",
-    "railway": "station",
-    "train": "yes"
   }
 },
 {
