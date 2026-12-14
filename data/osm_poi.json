@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-09T06:21:49Z",
+    "timestamp_osm_base": "2026-12-14T09:50:36Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -24,7 +24,7 @@
     "addr:street": "康樂街",
     "alt_name:en": "Yuli Station",
     "name": "玉里",
-    "name:ami": "Posko",
+    "name:ami": "Takay",
     "name:en": "Yuli",
     "name:hak": "ngiug liˊ",
     "name:hak-Hant": "玉里",
