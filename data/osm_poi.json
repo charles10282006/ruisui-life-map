@@ -2,10 +2,10 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-21T13:09:23Z",
+    "timestamp_osm_base": "2026-12-29T04:07:27Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   ,
-    "note": "Served by backend: Overpass1"},
+    "note": "Served by backend: Overpass2"},
   "elements": [
 
 {
@@ -1908,6 +1908,64 @@
     "healthcare": "clinic",
     "healthcare:speciality": "orthopaedics",
     "name": "雄復骨科診所"
+  }
+},
+{
+  "type": "node",
+  "id": 14516626360,
+  "lat": 23.9857261,
+  "lon": 121.5915001,
+  "tags": {
+    "addr:city": "花蓮縣",
+    "addr:country": "TW",
+    "addr:district": "吉安鄉",
+    "addr:floor": "1",
+    "addr:full": "973花蓮縣吉安鄉建國路一段137之1號一樓",
+    "addr:housenumber": "137之1",
+    "addr:postcode": "973",
+    "addr:province": "台灣省",
+    "addr:street": "建國路一段",
+    "amenity": "pharmacy",
+    "branch": "花蓮建國",
+    "brand": "大樹藥局",
+    "brand:en": "Great Tree Pharmacy",
+    "brand:wikidata": "Q108167767",
+    "brand:zh": "大樹藥局",
+    "healthcare": "pharmacy",
+    "name": "大樹藥局",
+    "name:en": "Great Tree Pharmacy",
+    "name:zh": "大樹藥局",
+    "phone": "+886 3 8461699",
+    "website": "https://www.greattree.com.tw/"
+  }
+},
+{
+  "type": "node",
+  "id": 14516632523,
+  "lat": 23.9858853,
+  "lon": 121.5911455,
+  "tags": {
+    "addr:city": "花蓮縣",
+    "addr:country": "TW",
+    "addr:district": "吉安鄉",
+    "addr:floor": "1",
+    "addr:full": "973花蓮縣吉安鄉建國路一段141號一樓",
+    "addr:housenumber": "141",
+    "addr:postcode": "973",
+    "addr:province": "台灣省",
+    "addr:street": "建國路一段",
+    "amenity": "pharmacy",
+    "branch": "吉安建國",
+    "brand": "杏一醫療用品",
+    "brand:en": "MedFirst",
+    "brand:wikidata": "Q126368664",
+    "brand:zh": "杏一醫療用品",
+    "healthcare": "pharmacy",
+    "name": "杏一醫療用品",
+    "name:en": "MedFirst",
+    "name:zh": "杏一醫療用品",
+    "phone": "+886 3 8575611",
+    "website": "https://www.medfirst.com.tw/"
   }
 },
 {
