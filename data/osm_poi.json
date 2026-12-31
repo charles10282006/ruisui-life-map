@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.5.0",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-30T02:23:19Z",
+    "timestamp_osm_base": "2026-12-31T02:07:10Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1651,12 +1651,20 @@
 {
   "type": "node",
   "id": 7484172703,
-  "lat": 23.9861433,
-  "lon": 121.6020929,
+  "lat": 23.9861578,
+  "lon": 121.6019896,
   "tags": {
+    "addr:city": "花蓮縣",
+    "addr:district": "花蓮市",
+    "addr:floor": "1",
+    "addr:housenumber": "533-5",
+    "addr:postcode": "970",
+    "addr:street": "中山路",
     "amenity": "clinic",
     "healthcare": "clinic",
-    "name": "郭文勵皮膚科"
+    "healthcare:speciality": "dermatology",
+    "name": "郭文勵皮膚科",
+    "phone": "+886 3 8360968"
   }
 },
 {
